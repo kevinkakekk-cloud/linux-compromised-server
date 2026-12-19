@@ -1,0 +1,26 @@
+LINUX SSH HARDENING AND FIREWALL REVIEW
+=======================================
+
+1. SSH EFFECTIVE SECURITY CONFIGURATION
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+
+2. SSH CONFIGURATION VALIDATION
+SSH configuration validation completed successfully.
+
+3. SSH SERVICE STATUS
+active
+
+4. FIREWALL STATUS
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+
+
