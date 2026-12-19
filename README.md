@@ -111,3 +111,24 @@ It also demonstrated that identifying suspicious activity is only one part of in
 **Environment:** Ubuntu Linux  
 **Project Type:** Defensive Cybersecurity / Linux Security  
 **Focus:** Incident Investigation, Log Analysis, Server Hardening
+
+---
+
+## Project Documentation and Evidence
+
+Explore the supporting project materials:
+
+- [Final Incident Report](incident-report/final-incident-report.md)
+- [Original Incident Report](incident-report/incident-report.txt)
+- [Investigation Commands](commands/investigation-commands.md)
+- [Authentication Log Findings](evidence/02-log-analysis.txt)
+- [SSH and Firewall Review](evidence/03-ssh-firewall-review.txt)
+- [System Reconnaissance Screenshot](evidence/01-system-recon.png)
+- [Lessons Learned and Future Improvements](docs/lessons-learned.md)
+
+## Project Limitations
+
+This project uses a supplied authentication log dataset.
+The investigation environment and the Ubuntu hardening
+environment are separate. The findings do not establish
+that the Ubuntu virtual machine was compromised.
