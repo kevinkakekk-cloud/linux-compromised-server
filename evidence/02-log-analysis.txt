@@ -1,0 +1,26 @@
+LINUX AUTHENTICATION LOG INVESTIGATION
+======================================
+
+1. FAILED AUTHENTICATION COUNT
+115
+
+2. FAILED ATTEMPTS BY SOURCE IP
+    102 from 203.0.113.47
+      9 from 192.0.2.146
+      4 from 10.0.0.9
+
+3. SUCCESSFUL AUTHENTICATION EVENTS
+Jun 26 08:15:55 t240-web sshd[1961]: Accepted publickey for alice from 10.0.0.5 port 50631 ssh2
+Jun 26 08:47:02 t240-web sshd[6175]: Accepted publickey for alice from 10.0.0.5 port 50977 ssh2
+Jun 26 09:05:15 t240-web sshd[7143]: Accepted publickey for bob from 10.0.0.9 port 50001 ssh2
+Jun 26 09:32:09 t240-web sshd[9639]: Accepted publickey for alice from 10.0.0.5 port 50633 ssh2
+Jun 26 10:44:12 t240-web sshd[9812]: Accepted publickey for bob from 10.0.0.9 port 50771 ssh2
+Jun 26 12:45:09 t240-web sshd[6980]: Accepted password for admin from 203.0.113.47 port 41931 ssh2
+Jun 26 12:51:30 t240-web sshd[3409]: Accepted publickey for alice from 10.0.0.5 port 50302 ssh2
+Jun 26 13:11:41 t240-web sshd[6253]: Accepted publickey for alice from 10.0.0.5 port 50819 ssh2
+Jun 26 14:23:29 t240-web sshd[9908]: Accepted publickey for bob from 10.0.0.9 port 50307 ssh2
+Jun 26 16:02:02 t240-web sshd[2841]: Accepted publickey for alice from 10.0.0.5 port 50381 ssh2
+
+4. PRIVILEGED SUDO ACTIVITY
+Jun 26 12:46:02 t240-web sshd[1471]: sudo:    admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+
